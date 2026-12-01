@@ -7,7 +7,7 @@ import { mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "This is not ice, it is a first-class ticket out of the huddle: one cube buys your own private cold spot, and by tomorrow every penguin in the colony will know your name.";
+  "Last cube in Antarctica, and the glacier is not making more: buy it now, or spend the winter watching the penguin behind you show it off to the whole colony.";
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
